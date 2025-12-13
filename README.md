@@ -51,7 +51,7 @@ lib_deps =
 
 ### Local Library
 
-Alternatively, place the library in your project’s lib directory:
+Alternatively, place the library in your project’s `lib` directory:
 ```
 lib/
 └── harmona/
@@ -62,6 +62,8 @@ lib/
 ```
 
 ## Basic Usage
+
+### Include and Initialize
 
 ```cpp
 #include <Harmona.h>
@@ -158,7 +160,7 @@ buzzer.victory();
 
 ## Project Status
 
-Harmona is currently in beta.
+Harmona is currently in **beta**.
 The API is stable for its current feature set, with planned extensions focused on flexibility rather than complexity.
 
 ## Roadmap
