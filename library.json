@@ -1,0 +1,29 @@
+{
+  "name": "harmona",
+  "version": "1.0.0-beta",
+  "description": "A library that has built-in tones and melody for buzzer.",
+  "keywords": [
+    "utility",
+    "esp32",
+    "buzzer",
+    "tones",
+    "melody"
+  ],
+  "authors": [
+    {
+      "name": "Tabah Mulya",
+      "url": "https://github.com/tabah-mly"
+    }
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tabah-mly/harmona.git"
+  },
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": [
+    "espressif32"
+  ]
+}
