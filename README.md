@@ -1,4 +1,4 @@
-# Oculun
+# Harmona
 
 Harmona is a lightweight PlatformIO library for generating buzzer tones and simple melodies on the ESP32 using the hardware LEDC (PWM) peripheral.
 
